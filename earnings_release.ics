@@ -201,4 +201,44 @@ UID:📅 SHEL Earnings Release_2027-02-05
 DESCRIPTION:Termin-Quelle: Yahoo Finance (+1 Tag Korrektur).\nAbfrage am: 
  25.11.2026
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📅 MAIN Earnings Release
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270226
+UID:📅 MAIN Earnings Release_2027-02-26
+DESCRIPTION:Termin-Quelle: Yahoo Finance (+1 Tag Korrektur).\nAbfrage am: 
+ 01.12.2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📅 TRIN Earnings Release
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270225
+UID:📅 TRIN Earnings Release_2027-02-25
+DESCRIPTION:Termin-Quelle: Yahoo Finance (+1 Tag Korrektur).\nAbfrage am: 
+ 01.12.2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📅 ALV.DE Earnings Release
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270225
+UID:📅 ALV.DE Earnings Release_2027-02-25
+DESCRIPTION:Termin-Quelle: Yahoo Finance (+1 Tag Korrektur).\nAbfrage am: 
+ 01.12.2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📅 LGEN.L Earnings Release
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270309
+UID:📅 LGEN.L Earnings Release_2027-03-09
+DESCRIPTION:Termin-Quelle: Yahoo Finance (+1 Tag Korrektur).\nAbfrage am: 
+ 01.12.2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📅 TLX.DE Earnings Release
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270319
+UID:📅 TLX.DE Earnings Release_2027-03-19
+DESCRIPTION:Termin-Quelle: Yahoo Finance (+1 Tag Korrektur).\nAbfrage am: 
+ 01.12.2026
+END:VEVENT
 END:VCALENDAR
