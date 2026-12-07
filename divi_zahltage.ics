@@ -169,4 +169,12 @@ UID:💰 GBDC Dividende Zahltag_2026-12-30
 DESCRIPTION:Auszahlungstag (Payout Date) (Quelle: Yahoo Finance).\nZahlung
   startet am: 2026-12-30\nAbfrage: 21.11.2026
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:💰 CSWC Dividende Zahltag
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270405
+UID:💰 CSWC Dividende Zahltag_2027-03-31
+DESCRIPTION:Auszahlungstag (Payout Date) (Quelle: Yahoo Finance).\nZahlung
+  startet am: 2027-03-31\nAbfrage: 07.12.2026
+END:VEVENT
 END:VCALENDAR
