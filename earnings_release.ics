@@ -241,4 +241,12 @@ UID:📅 TLX.DE Earnings Release_2027-03-19
 DESCRIPTION:Termin-Quelle: Yahoo Finance (+1 Tag Korrektur).\nAbfrage am: 
  01.12.2026
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📅 AVGO Earnings Release
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270304
+UID:📅 AVGO Earnings Release_2027-03-04
+DESCRIPTION:Termin-Quelle: Yahoo Finance (+1 Tag Korrektur).\nAbfrage am: 
+ 11.12.2026
+END:VEVENT
 END:VCALENDAR
