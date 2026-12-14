@@ -177,4 +177,12 @@ UID:💰 CSWC Dividende Zahltag_2027-03-31
 DESCRIPTION:Auszahlungstag (Payout Date) (Quelle: Yahoo Finance).\nZahlung
   startet am: 2027-03-31\nAbfrage: 07.12.2026
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:💰 AVGO Dividende Zahltag
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270105
+UID:💰 AVGO Dividende Zahltag_2026-12-31
+DESCRIPTION:Auszahlungstag (Payout Date) (Quelle: Yahoo Finance).\nZahlung
+  startet am: 2026-12-31\nAbfrage: 14.12.2026
+END:VEVENT
 END:VCALENDAR
