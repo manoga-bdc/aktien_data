@@ -249,4 +249,12 @@ UID:📅 AVGO Earnings Release_2027-03-04
 DESCRIPTION:Termin-Quelle: Yahoo Finance (+1 Tag Korrektur).\nAbfrage am: 
  11.12.2026
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:📅 NN.AS Earnings Release
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270211
+UID:📅 NN.AS Earnings Release_2027-02-11
+DESCRIPTION:Termin-Quelle: Yahoo Finance (+1 Tag Korrektur).\nAbfrage am: 
+ 16.12.2026
+END:VEVENT
 END:VCALENDAR
